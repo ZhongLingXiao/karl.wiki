@@ -16,7 +16,7 @@ Karl (kazen rigging language) is an experimental project for learning flex & bis
 * [Examples](Examples)
 * Reference:
   * [Design Philosophy](Design-Philosophy)
-  * [Syntax Grammar](Syntax-Grammar)
+  * [Grammar](Grammar)
   * [Riglogic Description File Format (.krd)](Riglogic-File-Format)
 
 ## Community
