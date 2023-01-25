@@ -1,4 +1,4 @@
-Welcome to the karl wiki!
+![karl](https://github.com/ZhongLingXiao/karl-wiki/blob/master/thumb.jpeg)
 Karl (kazen rigging language) is an experimental project for learning flex & bison and llvm. 
 
 # For Users
